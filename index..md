@@ -1,6 +1,6 @@
 ---
 title: sıdıka bor
-permalink:/
+permalink: /
 ---
 
 # Hi, I'm sıdıka bor👋
